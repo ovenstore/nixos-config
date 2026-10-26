@@ -193,7 +193,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Launch applications
-    Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
+    Mod+Return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty" "+new-window"; }
     Mod+Shift+B hotkey-overlay-title="Run an Application: brave" { spawn "brave"; }
     Mod+Shift+P hotkey-overlay-title="Open Password Manager: keepass-xc" { spawn-sh "keepassxc"; }
 

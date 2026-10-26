@@ -4,6 +4,7 @@
   hjem.users.${username}.packages = with pkgs; [
     # Essential Desktop Apps
     brave
+    firefox
     ghostty
     obsidian
     nautilus
@@ -13,12 +14,9 @@
     # Extra Desktop Apps
     code-cursor
     discord
-    googleearth-pro
     gthumb
     telegram-desktop
     tor-browser
-
-    zap # funsies
 
     # Unity
     unityhub
