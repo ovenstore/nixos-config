@@ -4,11 +4,11 @@
   hjem.users.${username}.packages = with pkgs; [
     # Essential Desktop Apps
     brave
-    firefox
     ghostty
     obsidian
     nautilus
     keepassxc
+    vlc
     vscode
 
     # Extra Desktop Apps
