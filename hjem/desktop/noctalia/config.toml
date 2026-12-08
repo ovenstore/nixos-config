@@ -240,7 +240,7 @@ wallpaper_scheme = "vibrant"
 
     [theme.templates]
     builtin_ids = [ "alacritty", "btop", "gtk3", "gtk4", "ghostty", "helix", "hyprland", "kitty", "niri", "qt" ]
-    community_ids = [ "obsidian", "vscode", "bat", "yazi" ]
+    community_ids = [ "obsidian", "vscode", "zathura", "bat", "eza", "yazi" ]
 
 [wallpaper]
 directory = "/home/oven/nixos-config/wallpapers"

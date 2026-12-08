@@ -9,12 +9,36 @@ sort_sensitive = false
 [[opener.extract]]
 desc = "extract here with ouch"
 for = "unix"
-run = 'ouch d -y "$@"'
+run = 'ouch d -y %s'
 
 [[opener.pdf]]
 desc = "open in zathura"
+for = "unix"
+run = 'zathura %s'
+
+[[opener.image]]
+desc = "view in terminal with mpv"
+for = "unix"
+block = true
+run = 'mpv --vo=kitty --profile=sw-fast --really-quiet --image-display-duration=inf %s'
+
+[[opener.video]]
+desc = "open in VLC"
+for = "unix"
 orphan = true
-run = 'zathura "$@"'
+run = 'mpv --keep-open=always %s'
+
+[[open.prepend_rules]]
+mime = "application/pdf"
+use = [ "pdf", "reveal" ]
+
+[[open.prepend_rules]]
+mime = "image/*"
+use = [ "image", "reveal" ]
+
+[[open.prepend_rules]]
+mime = "video/*"
+use = [ "video", "reveal" ]
 
 [[plugin.prepend_fetchers]]
 url = "*"

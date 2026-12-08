@@ -1,0 +1,45 @@
+// ======================================================================== //
+// Input
+// ======================================================================== //
+
+input {
+    keyboard {
+        xkb {
+            layout "us"
+        }
+
+        numlock
+    }
+
+    touchpad {
+        tap
+        natural-scroll
+    }
+
+    mouse {
+        natural-scroll
+    }
+
+    // Move cursor to the center of newly focused windows
+    warp-mouse-to-focus 
+
+    // Focus windows under the cursor
+    focus-follows-mouse max-scroll-amount="0%"   
+}
+
+
+// ======================================================================== //
+// Output
+// ======================================================================== //
+
+output "eDP-1" {
+    // Resulution and frame rate
+    mode "1920x1280"
+
+    // You can use integer or fractional scale, for example use 1.5 for 150% scale.
+    scale 1
+
+    // Whether to rotate the screen
+    transform "normal" 
+
+}

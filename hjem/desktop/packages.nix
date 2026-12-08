@@ -8,8 +8,8 @@
     obsidian
     nautilus
     keepassxc
-    vlc
     vscode
+    zathura
 
     # Extra Desktop Apps
     code-cursor
@@ -17,6 +17,7 @@
     gthumb
     telegram-desktop
     tor-browser
+    vlc
 
     # Unity
     unityhub

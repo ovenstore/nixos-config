@@ -1,0 +1,28 @@
+// ======================================================================== //
+// Gestures
+// ======================================================================== //
+
+gestures {
+    // Open the Niri overview when cursor goes to the top left corner
+    hot-corners {
+        off
+    }
+}
+
+
+// ======================================================================== //
+// Workspace Overview Configuration
+// ======================================================================== //
+
+// Place the regular wallpaper on the overview backdrop
+layer-rule {
+  match namespace="^noctalia-wallpaper"
+  place-within-backdrop true
+}
+
+// Disable workspace shadows in the overview
+overview {
+  workspace-shadow {
+    off
+  }
+}

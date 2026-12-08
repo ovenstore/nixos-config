@@ -1,0 +1,35 @@
+// ======================================================================== //
+// Startup Configuration
+// ======================================================================== //
+
+// No hotkey legend at startup
+hotkey-overlay {
+    skip-at-startup
+}
+
+// Autostart applications
+spawn-sh-at-startup "sleep 1 && keepassxc"
+
+
+// ======================================================================== //
+// Miscellaneous BS
+// ======================================================================== //
+
+// Where to save screen shots
+screenshot-path "~/Pictures/Screenshots/Screenshot_%Y-%m-%d_%H-%M-%S.png"
+
+// No client-side decorations
+prefer-no-csd
+
+// Cursor theming
+cursor {
+    xcursor-theme "Bibata-Original-Classic"
+    xcursor-size 20
+}
+
+
+// ======================================================================== //
+// Animations
+// ======================================================================== //
+
+animations { }

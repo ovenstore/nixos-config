@@ -18,6 +18,7 @@
     imagemagick
     libgcc
     mediainfo
+    mpv
     ouch
     p7zip
     ripgrep
@@ -27,6 +28,7 @@
     yazi
     zoxide
 
+    nodejs
     python3
   ];
 }
