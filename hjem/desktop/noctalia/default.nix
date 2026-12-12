@@ -1,8 +1,7 @@
 { inputs, lib, pkgs, username, ... }:
 
 let
-  noctaliaPackage =
-    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  noctaliaPackage = inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
   updateNoctalia = pkgs.writeShellScriptBin "update-noctalia" ''
     set -euo pipefail

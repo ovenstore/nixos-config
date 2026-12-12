@@ -21,7 +21,8 @@
 
     # Unity
     unityhub
-    dotnet-sdk_9
+    # dotnet-sdk_9
+    dotnet-sdk_10
 
     # Niri support
     xwayland-satellite
