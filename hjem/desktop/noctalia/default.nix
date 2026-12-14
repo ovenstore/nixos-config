@@ -42,6 +42,7 @@ in
     partOf = [ "graphical-session.target" ];
     after = [ "graphical-session.target" ];
     wantedBy = [ "graphical-session.target" ];
+    enableDefaultPath = false;
 
     serviceConfig = {
       ExecStart = "${lib.getExe noctaliaPackage}";
