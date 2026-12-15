@@ -1,5 +1,6 @@
 {
   imports = [
+    ./alacritty
     ./ghostty
     ./gtk
     ./hyprland

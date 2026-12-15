@@ -4,6 +4,7 @@
     ./boot.nix
     ./desktop.nix
     ./env.nix
+    ./fonts.nix
     ./ghostty.nix
     ./keyd.nix
     ./kvm.nix

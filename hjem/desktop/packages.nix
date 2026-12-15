@@ -13,15 +13,13 @@
 
     # Extra Desktop Apps
     code-cursor
+    chromium
     discord
     gthumb
-    telegram-desktop
-    tor-browser
     vlc
 
     # Unity
     unityhub
-    # dotnet-sdk_9
     dotnet-sdk_10
 
     # Niri support

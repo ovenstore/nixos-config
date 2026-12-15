@@ -1,0 +1,93 @@
+
+{
+  "display": {
+    "separator": "  "
+  },
+  "logo": {
+    "source": "nixos",
+    "type": "builtin"
+  },
+  "modules": [
+    {
+      "format": "┌────────────────────────────────────────┐",
+      "type": "custom"
+    },
+    {
+      "format": "{2} {9}",
+      "key": " ",
+      "type": "os"
+    },
+    {
+      "key": " ",
+      "type": "kernel"
+    },
+    {
+      "key": " ",
+      "type": "packages"
+    },
+    {
+      "key": " ",
+      "type": "shell"
+    },
+    {
+      "key": " ",
+      "type": "terminal"
+    },
+    {
+      "key": " ",
+      "type": "editor"
+    },
+    {
+      "format": "{2} {3}",
+      "key": "󰖲 ",
+      "type": "wm"
+    },
+    {
+      "format": "└────────────────────────────────────────┘",
+      "type": "custom"
+    },
+    {
+      "format": "┌────────────────────────────────────────┐",
+      "type": "custom"
+    },
+    {
+      "format": "{name}",
+      "key": " ",
+      "type": "cpu"
+    },
+    {
+      "format": "{name} {dedicated-total}",
+      "key": "󰺷 ",
+      "type": "gpu"
+    },
+    {
+      "format": "{1} / {2} [{3}]",
+      "key": " ",
+      "type": "memory"
+    },
+    {
+      "format": "{1} / {2} [{3}]",
+      "key": "󰋊 ",
+      "type": "disk"
+    },
+    {
+      "key": "󱦟 ",
+      "text": "birth_install=$(stat -c %W /); current=$(date +%s); time_progression=$((current - birth_install)); days_difference=$((time_progression / 86400)); echo $days_difference days",
+      "type": "command"
+    },
+    {
+      "key": "󱫐 ",
+      "type": "uptime"
+    },
+    {
+      "key": " ",
+      "symbol": "circle",
+      "type": "colors"
+    },
+    {
+      "format": "└────────────────────────────────────────┘",
+      "type": "custom"
+    },
+    "break"
+  ]
+}
